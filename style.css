@@ -192,3 +192,20 @@ h2 {
 html {
     scroll-behavior: smooth;
 }
+
+/* Guild Charter headings */
+
+.guild-section h3 {
+    color: #e6c878;
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Spacing between charter paragraphs */
+
+.guild-section h3 + p {
+    margin-bottom: 35px;
+}
