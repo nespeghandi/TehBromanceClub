@@ -234,3 +234,91 @@ html {
     margin-top: 15px;
     margin-bottom: 20px;
 }
+
+
+/* The Legend of the First Bromance */
+
+.bromance-lore {
+    padding: 100px 20px;
+    background: linear-gradient(
+        180deg,
+        #080f1d 0%,
+        #101d35 50%,
+        #080f1d 100%
+    );
+}
+
+.lore-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 60px 45px;
+
+    border: 1px solid #8b6914;
+    background: rgba(5, 10, 19, 0.6);
+
+    box-shadow: 0 0 40px rgba(212,175,55,0.08);
+}
+
+.lore-symbol {
+    font-size: 45px;
+    color: #d4af37;
+    margin-bottom: 25px;
+    text-shadow: 0 0 20px rgba(212,175,55,0.4);
+}
+
+.bromance-lore h2 {
+    font-size: clamp(24px, 4vw, 36px);
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.lore-divider {
+    color: #d4af37;
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+
+.lore-text p {
+    max-width: 720px;
+    margin: 0 auto 30px;
+    line-height: 2.2;
+    font-size: 15px;
+    color: #c7cbd4;
+}
+
+.lore-text .lore-emphasis {
+    color: #e6c878;
+    font-style: italic;
+    margin-top: 45px;
+}
+
+.lore-text .lore-ending {
+    color: #d4af37;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.8;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+
+    .bromance-lore {
+        padding: 60px 15px;
+    }
+
+    .lore-container {
+        padding: 40px 20px;
+    }
+
+    .lore-text p {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    .lore-text .lore-ending {
+        font-size: 16px;
+    }
+}
