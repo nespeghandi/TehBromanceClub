@@ -1,7 +1,136 @@
+/* General appearance */
+
 body {
-    background-color: #142c50;
-    color: #f5d78e;
-    font-family: Arial, sans-serif;
+    margin: 0;
+    background: radial-gradient(
+        ellipse at center,
+        #18345c 0%,
+        #0a1528 60%,
+        #050a13 100%
+    );
+
+    color: #e8d5a3;
+    font-family: 'Cinzel', serif;
     text-align: center;
-    padding: 50px;
+}
+
+/* Main welcome section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Alliance emblem */
+
+.guild-emblem {
+    font-size: 65px;
+    color: #d4af37;
+    margin-bottom: 15px;
+    text-shadow: 0 0 25px #c69b30;
+}
+
+/* Alliance faction text */
+
+.faction {
+    color: #8bb9ff;
+    letter-spacing: 6px;
+    font-size: 14px;
+}
+
+/* Main guild title */
+
+h1 {
+    font-size: clamp(36px, 7vw, 85px);
+    font-weight: 900;
+    margin: 15px 0;
+
+    background: linear-gradient(
+        to bottom,
+        #fff0b3,
+        #d4af37,
+        #8b6914
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    text-shadow: 0 5px 25px rgba(212,175,55,0.2);
+}
+
+/* Decorative divider */
+
+.divider {
+    color: #d4af37;
+    font-size: 28px;
+    margin: 20px;
+}
+
+/* Subtitle */
+
+h2 {
+    color: #e6c878;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+/* Description */
+
+.description {
+    max-width: 650px;
+    font-size: 15px;
+    line-height: 2;
+    color: #c7cbd4;
+}
+
+/* Guild motto */
+
+.motto {
+    margin-top: 25px;
+    color: #d4af37;
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* Guild button */
+
+.guild-button {
+    margin-top: 35px;
+    padding: 16px 35px;
+
+    border: 1px solid #d4af37;
+    color: #f5d78e;
+    background: rgba(10, 25, 50, 0.8);
+
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.guild-button:hover {
+    background: #d4af37;
+    color: #081326;
+    box-shadow: 0 0 25px rgba(212,175,55,0.5);
+}
+
+/* About section */
+
+#about {
+    padding: 80px 20px;
+    background: #080f1d;
+    border-top: 1px solid #8b6914;
+}
+
+#about p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2;
+    color: #c7cbd4;
 }
