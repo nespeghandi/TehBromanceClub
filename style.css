@@ -322,3 +322,16 @@ html {
         font-size: 16px;
     }
 }
+
+/* Better paragraph spacing in Bromance lore */
+
+.bromance-lore .lore-text p {
+    margin-bottom: 45px;
+    line-height: 1.8;
+}
+
+/* Keep the final paragraph neatly positioned */
+
+.bromance-lore .lore-text p:last-child {
+    margin-bottom: 0;
+}
