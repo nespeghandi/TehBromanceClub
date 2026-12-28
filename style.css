@@ -134,3 +134,61 @@ h2 {
     line-height: 2;
     color: #c7cbd4;
 }
+
+/* Guild Hall navigation */
+
+.guild-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+    background: #080f1d;
+    border-top: 1px solid #8b6914;
+    border-bottom: 1px solid #8b6914;
+}
+
+.guild-navigation a {
+    color: #d4af37;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.guild-navigation a:hover {
+    color: #ffffff;
+    background: #142c50;
+}
+
+/* Guild Hall sections */
+
+.guild-section {
+    padding: 80px 20px;
+    border-bottom: 1px solid #8b6914;
+    background: #080f1d;
+}
+
+.guild-section:nth-of-type(even) {
+    background: #101d35;
+}
+
+.guild-section h2 {
+    color: #d4af37;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.guild-section p {
+    max-width: 650px;
+    margin: auto;
+    color: #c7cbd4;
+    line-height: 2;
+    font-size: 15px;
+}
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
