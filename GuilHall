@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guild Hall | TehBromanceClub</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="hero">
+
+        <div class="guild-emblem">⚜</div>
+
+        <p class="faction">✦ WELCOME TO THE GUILD HALL ✦</p>
+
+        <h1>TehBromanceClub</h1>
+
+        <div class="divider">⚔</div>
+
+        <h2>Where Legends Become Friends</h2>
+
+        <p class="description">
+            Beyond these gates lies more than a guild.
+            Here, adventurers become companions,
+            friendships are forged, and every journey
+            becomes a story worth telling.
+        </p>
+
+        <a href="index.html" class="guild-button">
+            RETURN TO THE KINGDOM
+        </a>
+
+    </main>
+
+    <section id="about">
+        <h2>Our Brotherhood</h2>
+
+        <p>
+            We believe that Azeroth is best experienced together.
+            Whether you're exploring distant lands,
+            conquering dungeons, or simply enjoying
+            a peaceful evening among friends,
+            there is always a place for you here.
+        </p>
+    </section>
+
+</body>
+</html>
