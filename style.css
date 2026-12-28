@@ -220,3 +220,17 @@ html {
     border-top: none;
     border-bottom: 1px solid #8b6914;
 }
+
+
+/* Better spacing between motto and button */
+.guild-section .motto {
+    margin-top: 25px;
+    margin-bottom: 35px;
+}
+
+/* Proper spacing for buttons inside sections */
+.guild-section .guild-button {
+    display: inline-block;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
