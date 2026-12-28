@@ -209,3 +209,14 @@ html {
 .guild-section h3 + p {
     margin-bottom: 35px;
 }
+
+
+/* Guild Hall top navigation */
+.guild-navigation {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    border-top: none;
+    border-bottom: 1px solid #8b6914;
+}
