@@ -354,3 +354,14 @@ html {
     padding: 16px 35px;
     box-sizing: border-box;
 }
+
+
+/* TehBromanceClub Guild Emblem */
+
+.guild-emblem img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+
+    filter: drop-shadow(0 0 12px rgba(212,175,55,0.5));
+}
