@@ -1,1 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bro Pic of the Month | TehBromanceClub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .bropic-container {
+            max-width: 900px;
+            margin: 80px auto;
+            padding: 30px;
+            text-align: center;
+            color: #f4e6c8;
+        }
+
+        .bropic-card {
+            background: rgba(15, 18, 25, 0.9);
+            border: 1px solid #a88b53;
+            border-radius: 12px;
+            padding: 40px 25px;
+            margin-top: 30px;
+        }
+
+        .bropic-container h1,
+        .bropic-container h2 {
+            font-family: 'Cinzel', serif;
+            color: #e8c987;
+        }
+
+        .bropic-container p {
+            line-height: 1.8;
+        }
+
+        .discord-button {
+            background: #5865F2;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 15px 30px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .discord-button:hover {
+            background: #4752c4;
+        }
+
+        .logout-button {
+            background: #493626;
+            color: #f4e6c8;
+            border: 1px solid #a88b53;
+            border-radius: 8px;
+            padding: 12px 25px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .status-message {
+            margin-top: 20px;
+            color: #e8c987;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="bropic-container">
+
+        <h1>🎩 Bro Pic of the Month</h1>
+
+        <p>
+            Every month, the Brotherhood celebrates its finest moments,
+            funniest adventures, and most legendary screenshots.
+        </p>
+
+        <section class="bropic-card">
+
+            <h2>Enter the Brotherhood</h2>
+
+            <div id="logged-out" class="hidden">
+
+                <p>
+                    Sign in with Discord to participate in
+                    Bro Pic of the Month.
+                </p>
+
+                <button id="login-button" class="discord-button">
+                    Login with Discord
+                </button>
+
+            </div>
+
+            <div id="logged-in" class="hidden">
+
+                <h3 id="welcome-message"></h3>
+
+                <p>
+                    You have successfully signed in with Discord!
+                </p>
+
+                <button id="logout-button" class="logout-button">
+                    Log Out
+                </button>
+
+            </div>
+
+            <p id="status-message" class="status-message">
+                Checking login status...
+            </p>
+
+        </section>
+
+      <section class="bropic-card">
+
+    <h2>This Month's Contest</h2>
+
+    <p>
+        The Brotherhood's finest pictures will appear here.
+    </p>
+
+    <p>
+        Submit your pictures through our Discord server.
+        Once voting opens, guild members will be able
+        to choose their favorite.
+    </p>
+
+    <p>
+        Going solo? Not in this competition!
+    </p>
+
+    <p>
+        Every Bro Pic must feature at least two guild members.
+        Epic battles, ridiculous accidents, glorious victories,
+        or questionable decisions. As long as a fellow Bro
+        is by your side, you're in!
+    </p>
+
+    <p>
+        Because legends are better when shared.
+    </p>
+
+    <p>
+        🏆 May the finest Bro Pic win!
+    </p>
+
+</section>
+
+        <p>
+            <a href="index.html" style="color:#e8c987;">
+                ← Return to the Guild Hall
+            </a>
+        </p>
+
+    </main>
+
+    <!-- SUPABASE LIBRARY -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script>
+
+        // SUPABASE CONFIGURATION
+
+        const SUPABASE_URL =
+            "https://ubqkkdpmpaldaewdunbw.supabase.co";
+
+        const
