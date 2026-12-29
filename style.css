@@ -334,3 +334,23 @@ html {
 .bromance-lore .lore-text p:last-child {
     margin-bottom: 0;
 }
+
+
+/* Brotherhood bottom navigation */
+
+.brotherhood-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+    background: #080f1d;
+    border-top: none;
+    text-align: center;
+}
+
+.brotherhood-footer .guild-button {
+    display: inline-block;
+    margin: 0;
+    padding: 16px 35px;
+    box-sizing: border-box;
+}
