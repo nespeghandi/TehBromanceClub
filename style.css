@@ -386,3 +386,11 @@ html {
     display: block;
     filter: drop-shadow(0 0 10px rgba(212,175,55,0.5));
 }
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+}
