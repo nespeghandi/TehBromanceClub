@@ -425,3 +425,26 @@ nav {
 #site-menu .guild-navigation a:hover {
     color: #fff0b3;
 }
+
+
+/* Bro Pic of the Month - Back Button */
+
+.bro-back-button {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 25px 0;
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+    color: #d4af37;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.bro-back-button:hover {
+    background: #d4af37;
+    color: #080e1b;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
