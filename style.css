@@ -394,3 +394,34 @@ nav {
     flex-wrap: wrap;
     gap: 12px 25px;
 }
+
+
+/* Shared navigation menu */
+
+#site-menu {
+    width: 100%;
+    background: #080e1b;
+    border-bottom: 1px solid #b89538;
+}
+
+#site-menu .guild-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    padding: 25px 20px;
+}
+
+#site-menu .guild-navigation a {
+    color: #d4af37;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+#site-menu .guild-navigation a:hover {
+    color: #fff0b3;
+}
